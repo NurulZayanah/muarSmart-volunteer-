@@ -1,0 +1,11 @@
+[theme]
+paddingTop = "1rem"
+textColor = "#111827"
+baseFontSize = 18
+baseFontWeight = 500
+headingFontSizes = ["3rem", "2.5rem", "2rem", "1.75rem", "1.5rem", "1.25rem"]
+headingFontWeights = [800, 800, 750, 700, 700, 700]
+codeFontSize = "1rem"
+codeFontWeight = 600
+metricValueFontSize = "2.5rem"
+metricValueFontWeight = 800
